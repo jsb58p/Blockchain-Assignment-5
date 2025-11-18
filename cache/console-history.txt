@@ -1,0 +1,9 @@
+tx.hash
+});  type: 0                        // legacy; avoids 1559/legacy mismatch  gasPrice: ethers.parseUnits("50000","gwei"),  // big bump so it wins  gasLimit: 1_800_000,          // >= any old limit  nonce: firstPending,          // IMPORTANT: not 6549; use mined+1  value: 0,  to: a,let tx = await s.sendTransaction({
+// send a "self-cancel" replacement for that nonce
+console.log({ address:a, mined, firstPending });
+const firstPending = mined + 1;
+const mined = await ethers.provider.getTransactionCount(a, "latest");
+// last mined & first pending
+const a = await s.getAddress();
+const [s] = await ethers.getSigners();
